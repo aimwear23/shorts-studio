@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "title": "The bridge that broke in step",
+  "format": { "width": 1080, "height": 1920, "fps": 30 },
+  "audio": {
+    "voice": "audio/voice.wav",
+    "mix": "audio/mix.wav",
+    "music": { "file": "assets/music/calm-pulse.mp3", "gainDb": -20, "duck": true }
+  },
+  "captions": { "file": "captions.json", "burnIn": true, "uppercase": true },
+  "style": {
+    "background": "#11151C",
+    "text": "#FFFFFF",
+    "accent": "#FFD23F",
+    "font": "Inter",
+    "fontFile": "assets/fonts/Inter-Bold.ttf"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 2.4,
+      "layout": "title",
+      "text": "Soldiers broke this bridge by walking",
+      "motion": "zoom-in",
+      "sfx": [{ "file": "assets/sfx/boom.wav", "at": 0.0, "gainDb": -8 }]
+    },
+    {
+      "id": "where",
+      "start": 2.4,
+      "end": 5.3,
+      "layout": "image",
+      "src": "assets/img/bridge.jpg",
+      "text": "Manchester, 1831",
+      "motion": "pan-left"
+    },
+    {
+      "id": "count",
+      "start": 5.3,
+      "end": 8.0,
+      "layout": "stat",
+      "value": "74",
+      "label": "soldiers marching in step"
+    },
+    {
+      "id": "why",
+      "start": 8.0,
+      "end": 12.6,
+      "layout": "list",
+      "heading": "What went wrong",
+      "items": ["Same rhythm", "Bridge swings", "Bolt snaps"]
+    },
+    {
+      "id": "rule",
+      "start": 12.6,
+      "end": 16.0,
+      "layout": "quote",
+      "text": "Break step on the bridge.",
+      "by": "Army rule since then"
+    }
+  ]
+}
